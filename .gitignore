@@ -1,0 +1,8 @@
+# Ignore Files
+*.zip
+*.csv
+*.DS_Store
+
+# Ignore Folders
+node_modules
+fotos
